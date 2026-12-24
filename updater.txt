@@ -1,1 +1,1 @@
-1.0 stable:https://4br.me/eclipselauncherv1_0
+1.0-stable:https://4br.me/eclipselauncherv1_0
