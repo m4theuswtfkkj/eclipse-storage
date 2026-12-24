@@ -1,1 +1,1 @@
-1.0.3-alpha:https://www.iakunamc.com/eclipselauncher
+1.0:https://4br.me/eclipselauncherv1_0
